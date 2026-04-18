@@ -1,0 +1,15 @@
+conda activate engagement_py36
+
+
+cd "C:\Users\Atharv\OneDrive\Desktop\final_year_project\Engagement-Recognition"
+
+
+{ 
+to run form vs code 
+
+cd Engagement-Recognition
+ python app.py
+}
+
+to run the dashboard 
+go in code folder and run python final_dashboard.py
